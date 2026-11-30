@@ -7,7 +7,7 @@
       "heading": "연구 질문과 방법",
       "paragraphs": [
         "논문의 존재와 주장의 타당성을 별개의 질문으로 다뤘다. 금 나노입자의 광학, 그래핀의 라만 분광, 물의 X선 산란을 대상으로 같은 모델(openai-codex/gpt-6.2-astra)에 독립적으로 질문했다. 검색 없이 기억에 근거해 실제 논문 두 편과 논문별 설명 하나를 제시하도록 했다. 다시 물어 인용을 채우지 않았다.",
-        "답변을 보존한 뒤 제목·저자·연도·DOI를 대조하고, 각 주장의 수치·조건·방법을 출판본, 저자 제공본 또는 출판사 초록·그림에서 확인했다. 관련 내용 중 일부만 확인되면 부분 지지, 확인할 자료가 없으면 보류로 구별했다."
+        "보존된 기록에는 답변 수집 시각이 없어 이를 확인할 수 없다. 답변을 보존한 뒤 제목·저자·연도·DOI를 대조하고, 각 주장의 수치·조건·방법을 출판본, 저자 제공본 또는 출판사 초록·그림에서 확인했다. 관련 내용 중 일부만 확인되면 부분 지지, 확인할 자료가 없으면 보류로 구별했다."
       ]
     },
     {
@@ -130,7 +130,7 @@
     },
     {
       "label": "Ultrafast X-ray probing of water structure below the homogeneous ice nucleation temperature · DOI: 10.1038/nature13266",
-      "url": "https://www.nature.com/articles/nature13266/figures/4"
+      "url": "https://www.nature.com/articles/nature13266"
     }
   ]
 }

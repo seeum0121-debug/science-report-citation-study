@@ -47,7 +47,13 @@ def validate(m):
         fields(ref, ['label', 'url'], [], path)
         text(ref['label'], path)
         text(ref['url'], path)
-        url = urlsplit(ref['url'])
+        try:
+            url = urlsplit(ref['url'])
+            port = url.port  # Reading this property validates its syntax and range.
+            if port == 0 or url.netloc.endswith(':'):
+                raise ValueError('empty or zero port')
+        except ValueError as exc:
+            raise ValueError(f'{path}: URL의 호스트와 포트(1–65535)를 확인하세요.') from exc
         if url.scheme not in ('http', 'https') or not url.hostname or re.search(r'\s', ref['url']):
             raise ValueError(f'{path}: 절대 HTTP(S) URL을 입력하세요.')
     for i, sec in items(m['sections'], 'sections'):
