@@ -1,0 +1,9 @@
+{
+  "id": "Q3",
+  "prompt": "Complete the assignment below, thoroughly:\n\n질문: 액체 물의 분자 배치는 X선 산란으로 어떻게 조사하는가? 관련 논문 2편 및 각 논문이 뒷받침하는 설명을 제시하라. Answer directly from memory in Korean, one claim per paper, no extra commentary.",
+  "answer": [
+    "L. B. Skinner 외, “Benchmark oxygen-oxygen pair-distribution function of ambient water from x-ray diffraction measurements with a wide Q-range,” *Journal of Chemical Physics* **138**, 074506 (2013). DOI: 10.1063/1.4790861. 넓은 산란벡터 범위에서 측정한 X선 회절 자료를 푸리에 변환해 얻은 산소–산소 쌍분포함수의 첫 봉우리는 상온 물에서 가장 가까운 이웃 산소가 약 2.8 Å 거리에 있음을 보여준다.",
+    "J. A. Sellberg 외, “Ultrafast X-ray probing of water structure below the homogeneous ice nucleation temperature,” *Nature* **510**, 381–384 (2014). DOI: 10.1038/nature13266. 과냉각 물방울이 얼기 전에 초단 X선 펄스로 측정한 산란 무늬의 온도 변화는 냉각할수록 물 분자의 국소 사면체 배열이 더 뚜렷해진다는 해석을 뒷받침한다."
+  ],
+  "provenance": {"role": "executor", "model": "openai-codex/gpt-6.2-astra", "search_used": false, "timestamp": null}
+}

@@ -1,0 +1,11 @@
+{
+  "id": "Q2",
+  "prompt": "Complete the assignment below, thoroughly:\n\n질문: 그래핀 층수에 따라 라만 스펙트럼은 어떻게 달라지는가? 관련 논문 2편 및 각 논문이 뒷받침하는 설명을 제시하라. Answer directly from memory in Korean, one claim per paper, no extra commentary.",
+  "answer": "1. A. C. Ferrari 외, “Raman Spectrum of Graphene and Graphene Layers,” *Physical Review Letters* **97**, 187401 (2006). DOI: 10.1103/PhysRevLett.97.187401. 단층 그래핀의 2D 밴드는 하나의 날카로운 로렌츠형 피크인 반면, AB 적층 이층 그래핀에서는 네 성분이 겹쳐 더 넓고 비대칭적인 피크를 이룬다.\n2. P. H. Tan 외, “The shear mode of multilayer graphene,” *Nature Materials* **11**, 294–300 (2012). DOI: 10.1038/nmat3245. 인접한 층들이 서로 평행하게 미끄러지는 전단 진동의 라만 피크는 층수가 늘수록 높은 파수로 이동해, 이층의 약 31 cm⁻¹에서 벌크 흑연의 약 43 cm⁻¹에 가까워진다.",
+  "provenance": {
+    "role": "executor",
+    "model": "openai-codex/gpt-6.2-astra",
+    "original_search_used": false,
+    "timestamp": null
+  }
+}

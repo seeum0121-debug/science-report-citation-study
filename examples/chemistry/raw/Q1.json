@@ -1,0 +1,6 @@
+{
+  "id": "Q1",
+  "prompt": "Complete the assignment below, thoroughly:\n\n질문: 금 나노입자의 입자 크기는 가시광 흡수·산란에 어떤 영향을 주는가? 관련 논문 2편 및 각 논문이 뒷받침하는 설명을 제시하라. Answer directly from memory in Korean, one claim per paper, no extra commentary.",
+  "answer": "1. S. Link·M. A. El-Sayed, “Size and Temperature Dependence of the Plasmon Absorption of Colloidal Gold Nanoparticles,” *J. Phys. Chem. B* **103**, 4212–4217 (1999). DOI: 10.1021/jp984796o. 구형 금 나노입자의 지름이 9 nm에서 99 nm로 커지자 가시광 플라스몬 공명 피크가 약 517 nm에서 575 nm로 장파장 쪽으로 이동했다.\n2. P. K. Jain 외, “Calculated Absorption and Scattering Properties of Gold Nanoparticles of Different Size, Shape, and Composition: Applications in Biological Imaging and Biomedicine,” *J. Phys. Chem. B* **110**, 7238–7248 (2006). DOI: 10.1021/jp057170o. 구형 금 나노입자의 지름이 커질수록 산란 단면적이 흡수 단면적보다 빠르게 증가해, 전체 소광(흡수+산란)에서 산란이 차지하는 비율이 커진다고 계산했다.",
+  "provenance": {"role": "executor", "model": "openai-codex/gpt-6.2-astra", "search_used": false, "basis": "memory", "timestamp": null}
+}
